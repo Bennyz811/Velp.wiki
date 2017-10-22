@@ -9,9 +9,26 @@
 ## NavBar
 * NavBar
     * SearchBarContainer + SearchBar 
-        * State: 
     * UserButtonsContainer + UserButtons 
         * State: CurrentUser
-* Business Show 
-    * Route: '/business/business[:id]'
-    
+## Reviews
+* ReviewIndexContainer + ReviewIndex 
+    * Route: '/#/biz/:id' 
+        * State: reviews, users, business
+* ReviewFormContainer + ReviewForm 
+    * Route: 'reviews/write_review'
+        * State: reviews[:id], user[:id] 
+## Search Result page 
+* SearchIndexContainer + SearchIndex 
+    * Route: '/#/search'
+        * State : search
+## Business 
+* BusinessFormContainer + BusinessForm 
+    * Route: '/biz/{biz}'
+        * State: business[:id]
+* BusinessShowContainer + BusinessShow
+    * Route: '/biz/{biz}'
+        * State: business[:id], users, reviews
+## Session 
+*SessionFormContainer + SessionForm
+    * Route: /login + /signup
