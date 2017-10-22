@@ -18,12 +18,12 @@
   
 ## Frontend Routes
 
-*/{location}
-*/login
-*/signup
-*/user/user_id
-*/user_details_review_self/user_id
-*/biz/{restaurant}
-*/write_review/biz
-*/mail/{mail_id}
+* /{location}
+* /login
+* /signup
+* /user/user_id
+* /user_details_review_self/user_id
+* /biz/{restaurant}
+* /write_review/biz
+* /mail/{mail_id}
 
