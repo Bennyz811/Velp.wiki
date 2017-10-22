@@ -1,21 +1,22 @@
-
+# HTML 
+  * GET / StaticePagesController#root
 # API Endpoints
 
-# USER
+## USER
   * GET api/user - user information
   * POST api/users - sign up
 
-# REVIEWS
+## REVIEWS
   * GET api/user_detail_review_self_id - list of user reviews
   * POST api/write_review - create review
   * PATCH api/write_review/id - edit review / different from update
   * POST api/write_review/id - update review
   * DELETE api/write_review/id - delete review
 
-# SEARCH RESULTS
+## SEARCH RESULTS
   * GET api/search - search results show page
   
-# Frontend Routes
+## Frontend Routes
 
 */{location}
 */login
