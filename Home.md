@@ -1,4 +1,4 @@
-Welcome to the Velp wiki!
+Velp, a yelp clone, allow users to find, review and rate restaurants and businesses
 
 # Velp Proposal
 Velp here to help -- Coming Soon--
