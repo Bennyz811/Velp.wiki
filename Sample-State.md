@@ -1,4 +1,4 @@
-entities: {
+`entities: {
   reviews: {
     1: {
       id:1,
@@ -83,3 +83,4 @@ states:
 name,
 created_at,
 updated_at
+`
