@@ -30,5 +30,5 @@
     * Route: '/biz/{biz}'
         * State: business[:id], users, reviews
 ## Session 
-*SessionFormContainer + SessionForm
+* SessionFormContainer + SessionForm
     * Route: /login + /signup
