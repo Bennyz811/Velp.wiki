@@ -10,3 +10,18 @@ Velp, a yelp clone, is a business(restaurant focused) review application that al
 * Has user reviews on the business
 * Adequate seeds to show case features
 * Adequate styling
+## 5. Search and Filters 
+* Users can search for business with optional filters 
+* Adequate styling 
+* Bug free navigation 
+* Adequate seeds to showcase features 
+## 6. Reviews and Ratings 
+* Users can post and edit business ratings
+* Adequate styling 
+* Adequate seeds to showcase feature 
+* Bug free navigation 
+## 7. Map 
+* Users can view business and search result on map, by location
+* Adequate styling 
+* Adequate seeds to demonstrate features 
+* Bug free navigation
