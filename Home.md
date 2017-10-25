@@ -1,7 +1,7 @@
 Velp, a yelp clone, allow users to find, review and rate restaurants and businesses
 
 # Velp Proposal
-Velp here to help -- Coming Soon--
+[VELP](https://velptheyelp.herokuapp.com/) --here to help--
 + [MVP list](mvp-list)
 + [WireFrames](wireframes)
 + [Component Hierarchy](component-hierarchy)
